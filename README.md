@@ -1,8 +1,5 @@
 # 🏦 CreditWise Loan Approval System (AI Powered)
 
-🚀 Live App:  
-👉 https://creditwise-loan-ankit75.streamlit.app/
-
 ---
 
 ## 📌 Project Overview
@@ -27,7 +24,7 @@ This ML system helps in:
 ✅ Fast automated loan decisions  
 ✅ Reduced financial risk  
 ✅ Data-driven approval process  
-✅ Scalable banking AI solution  
+✅ Scalable banking AI solution
 
 ---
 
@@ -36,14 +33,17 @@ This ML system helps in:
 The system follows an end-to-end ML workflow:
 
 ### ✔ Data Preprocessing
+
 - Missing value handling using SimpleImputer
 - Feature scaling using StandardScaler
 - Categorical encoding using OneHotEncoder
 
 ### ✔ Model Used
+
 - Logistic Regression (Binary Classification)
 
 ### ✔ Model Evaluation
+
 - Train-test split validation
 - Real-world inference pipeline
 
@@ -62,22 +62,27 @@ The system follows an end-to-end ML workflow:
 ## ⚙️ Tech Stack
 
 **Machine Learning**
+
 - Scikit-learn
 - Pandas
 - NumPy
 
 **Web Framework**
+
 - Streamlit
 
 **Visualization**
+
 - Plotly
 
 **Deployment**
+
 - Streamlit Cloud
 
 ---
 
 ## 📂 Project Structure
+
 Creditwise_Loan_System/
 │
 ├── app.py
@@ -85,15 +90,6 @@ Creditwise_Loan_System/
 ├── scaler.pkl
 ├── requirements.txt
 └── train.py
-
----
-
-## 🚀 Deployment
-
-The project is deployed using **Streamlit Cloud** for real-time access.
-
-Live Link:
-👉 https://creditwise-loan-ankit75.streamlit.app/
 
 ---
 
@@ -106,14 +102,3 @@ Live Link:
 - Deploy on AWS / Docker
 
 ---
-
-## 👨‍💻 Author
-
-**Ankit Kumar**  
-AI/ML Enthusiast | Future Data Scientist  
-
----
-
-## ⭐ If you like this project
-
-Give a ⭐ on GitHub to support!
